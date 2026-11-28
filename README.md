@@ -7,7 +7,7 @@
 **Drewzz · macOS-like Linux, sin Hackintosh**
 
 [![shell27](https://img.shields.io/badge/shell27-Pro-000000?style=for-the-badge&logo=apple&logoColor=F5F5F5)](https://github.com/OptiJK181/shell27-Pro)
-[![doctor](https://img.shields.io/badge/doctor-220%20%E2%9C%93-34C759?style=for-the-badge&labelColor=000000)](https://github.com/OptiJK181/shell27-Pro)
+[![doctor](https://img.shields.io/badge/doctor-226%20%E2%9C%93-34C759?style=for-the-badge&labelColor=000000)](https://github.com/OptiJK181/shell27-Pro)
 [![Hyprland](https://img.shields.io/badge/Hyprland-0.57.2-2A9D8F?style=for-the-badge&labelColor=000000)](https://hyprland.org/)
 [![CachyOS](https://img.shields.io/badge/CachyOS-Linux-007AFF?style=for-the-badge&labelColor=000000)](https://cachyos.org/)
 
@@ -68,7 +68,7 @@ shell27-perf now     # medidor de sólo lectura
 - Cambiar de preset nunca baja el slider
 - TLP HWP `balance_performance`, turbo y 4.8 GHz intactos
 - Sin `thermald` ni `power-profiles-daemon`
-- Doctor: **220 ✓ / 0 ✗**
+- Doctor: **226 ✓ / 0 ✗**
 - Sin discos, Limine ni reboot tocados
 
 </td>
