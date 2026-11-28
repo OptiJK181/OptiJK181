@@ -153,6 +153,45 @@ Un clic en Ajustes.
 
 ---
 
+<!-- ===== SHELL27 · APPLE LAYER ===== -->
+
+<div align="center">
+
+### ‍◈ SEGUNDO PROYECTO · SHELL27
+
+<br/>
+
+<img width="120" src="https://raw.githubusercontent.com/OptiJK181/shell27-Pro/main/assets/linux-logo.png" alt="Mac mini" />
+
+# shell27
+
+**Un escritorio macOS-like en CachyOS/Hyprland.**
+Blur, dock, Finder y animaciones intactos. Sonido real. Sin Hackintosh.
+
+<br/>
+
+<a href="https://github.com/OptiJK181/shell27-Pro">
+<img src="https://img.shields.io/badge/REPO-SHELL27%E2%80%94PRO-F5F5F5?style=for-the-badge&labelColor=000000&logo=apple&logoColor=F5F5F5" />
+</a>
+<a href="https://github.com/OptiJK181/shell27-Pro#personalizaci%C3%B3n-tipo-apple">
+<img src="https://img.shields.io/badge/APPLE%20STYLE-216%20%E2%9C%93-34C759?style=for-the-badge&labelColor=000000" />
+</a>
+
+<br/>
+
+| Iconos | GTK | Fondo | Siri | Audio |
+|:---:|:---:|:---:|:---:|:---:|
+| MacOS-Like-Dark | MacTahoe Dark/Light | Tahoe 4K ↔ 6K | Type-to-Siri | 6 biquads |
+| `QS_ICON_THEME` | auto sync | Day/Night | sin wake word | `shell27_eq` |
+
+<br/>
+
+> *Nothing por fuera. Apple por dentro. Linux al mando.*
+
+</div>
+
+---
+
 <!-- ===== SOCIALS ===== -->
 
 <div align="center">
