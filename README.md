@@ -1,130 +1,75 @@
 <div align="center">
 
-<!-- wordmark Ndot 55 gigante -->
-<img src="https://readme-typing-svg.demolab.com?font=Ndot+55&size=64&duration=3200&pause=1400&color=D71921&center=true&vCenter=true&width=900&height=80&lines=OPTIJK181" alt="OPTIJK181" />
+<img src="https://raw.githubusercontent.com/OptiJK181/shell27-Pro/main/assets/linux-logo.png" width="132" alt="Mac mini" />
 
-<!-- sub línea tecleante -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=13&duration=2400&pause=600&color=8F8F8F&center=true&vCenter=true&multiline=true&repeat=false&width=780&height=76&lines=%3E+nothing+too+loud.+just+dots.;%3E+building+NDotShell+%E2%80%94+a+Nothing+OS+desktop+for+Hyprland;%3E+black+slabs+%C2%B7+1px+rims+%C2%B7+Ndot+55+numerals;%3E+one+accent.+no+more.+no+less." alt="typing" />
+# OptiJK181
 
-<br/>
+**Drewzz · macOS-like Linux, sin Hackintosh**
 
-<!-- los tres puntos Nothing con link al repo -->
-<a href="https://github.com/OptiJK181/NdotShell">
-<img width="80" src="https://img.shields.io/badge/●_●_●-000000?style=flat-square&labelColor=000000" />
-</a>
+[![shell27](https://img.shields.io/badge/shell27-Pro-000000?style=for-the-badge&logo=apple&logoColor=F5F5F5)](https://github.com/OptiJK181/shell27-Pro)
+[![doctor](https://img.shields.io/badge/doctor-217%20%E2%9C%93-34C759?style=for-the-badge&labelColor=000000)](https://github.com/OptiJK181/shell27-Pro)
+[![Hyprland](https://img.shields.io/badge/Hyprland-0.57.2-2A9D8F?style=for-the-badge&labelColor=000000)](https://hyprland.org/)
+[![CachyOS](https://img.shields.io/badge/CachyOS-Linux-007AFF?style=for-the-badge&labelColor=000000)](https://cachyos.org/)
 
 <br/>
-<br/>
 
-<!-- botones principales -->
-<a href="https://github.com/OptiJK181/NdotShell">
-<img src="https://img.shields.io/badge/NDOTSHELL-D71921?style=for-the-badge&labelColor=0B0B0B&logo=hyprland&logoColor=00FFD5" />
-</a>
-<a href="https://guns.lol/andr3wzz">
-<img src="https://img.shields.io/badge/GUNS.LOL-F5F5F5?style=for-the-badge&labelColor=0B0B0B" />
-</a>
-
-<br/>
-<br/>
-
-<!-- separador hairline -->
-<img width="400" src="https://img.shields.io/badge/───────────────-1B1B1B?style=flat-square&labelColor=1B1B1B" />
+> Blur, dock y animaciones intactos. Sonido real. Arranque intacto.
 
 </div>
 
 ---
 
-<!-- ===== PROYECTO PRINCIPAL ===== -->
-
 <div align="center">
 
-### ‍◈ PROYECTO PRINCIPAL
-
-<br/>
-
-# NDotShell
-
-**Un escritorio Nothing OS para Hyprland** — teléfono holograma 2.5D,
-Dynamic Island con agujero negro girando, drawers laterales gelatinosos,
-Pomodoro con stats persistentes, clipboard privado y wallpaper dinámico.
-
-<br/>
-
-<a href="https://github.com/OptiJK181/NdotShell/releases/latest">
-<img src="https://img.shields.io/badge/⬇_DESCARGAR_2.1.0-D71921?style=for-the-badge&labelColor=0B0B0B" />
-</a>
-<a href="https://github.com/OptiJK181/NdotShell">
-<img src="https://img.shields.io/badge/REPO-F5F5F5?style=for-the-badge&labelColor=0B0B0B" />
-</a>
-
-<br/>
-<br/>
-
-```fish
-# una línea — instala todo
-bash (curl -fsSL https://raw.githubusercontent.com/OptiJK181/NdotShell/main/get.sh | psub) --yes
-```
+### ◈ Proyecto principal
 
 </div>
+
+### shell27
+
+Un escritorio **macOS-like** en CachyOS + Hyprland: barra y dock estilo Tahoe,
+Finder integrado, Siri por teclado, AirDrop cifrado y un EQ de 6 biquads que
+**no baja el volumen** al cambiar de preset.
+
+<br/>
+
+<a href="https://github.com/OptiJK181/shell27-Pro">
+<img src="https://img.shields.io/badge/VER%20REPO-shell27%E2%80%94Pro-F5F5F5?style=for-the-badge&labelColor=000000&logo=github" />
+</a>
+<a href="https://github.com/OptiJK181/shell27-Pro#personalizaci%C3%B3n-tipo-apple">
+<img src="https://img.shields.io/badge/ESTILO%20APPLE-personalizaci%C3%B3n-007AFF?style=for-the-badge&labelColor=000000" />
+</a>
+
+```bash
+shell27-install      # instalación protegida
+shell27-update       # actualización sin romper el look
+shell27-perf now     # medidor de sólo lectura
+```
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-##### ◈ LO QUE HACE
+#### Lo que cuida
 
-&nbsp;
-
-**● TELÉFONO HOLOGRAMA 2.5D**
-
-Quick Panel con filamento de acento,
-pared translúcida y halo — render
-Nothing sobre QML puro.
-
-**● DRAWERS GELATINOSOS**
-
-Doble toque en las esquinas →
-Gaming (ventilador CPU, grabadora)
-y Focus (Pomodoro, pulpo 🐙).
-
-**● DYNAMIC ISLAND**
-
-Agujero negro girando con
-REC · Pomodoro · Música · Privado.
-
-**● DOCK DE MÚSICA**
-
-Vinilo con arte real del álbum,
-transporte y volumen.
+- Iconos `MacOS-Like-Dark` + `QS_ICON_THEME`
+- GTK `MacTahoe-Dark` / `MacTahoe-Light` sincronizado
+- Tahoe 4K ↔ 6K, originales intactos
+- Glass, sombras y animaciones intactos
+- Motion blur `false`: estética sin rastro
+- Game Mode temporal, sin cambiar tema
 
 </td>
 <td width="50%" valign="top">
 
-##### ◈ PRIVACIDAD Y MÁS
+#### Lo que hace
 
-&nbsp;
-
-**● MODO PRIVADO**
-
-Secretos nunca grabados.
-Historial en RAM, auto-wipe
-al bloquear la pantalla.
-
-**● 6 CANALES DE ACENTO**
-
-Red · Mono · Amber · Lime ·
-Blue · Violet — el diseño
-nunca cambia.
-
-**● WALLPAPER DINÁMICO**
-
-Mañana · día · tarde · noche —
-cambia solo con transición suave.
-
-**● UPDATE SYSTEM**
-
-Stable / Dev sin reinstalar.
-Un clic en Ajustes.
+- 6 presets reales, un solo sink `shell27_eq`
+- Cambiar de preset nunca baja el slider
+- TLP HWP `balance_performance`, turbo y 4.8 GHz intactos
+- Sin `thermald` ni `power-profiles-daemon`
+- Doctor: **217 ✓ / 0 ✗**
+- Sin discos, Limine ni reboot tocados
 
 </td>
 </tr>
@@ -132,131 +77,78 @@ Un clic en Ajustes.
 
 ---
 
-<!-- ===== STACK ===== -->
+<div align="center">
+
+### ◈ Atajos
+
+</div>
+
+| Tecla | Acción |
+|:---|:---|
+| `Super + B` | Helium |
+| `Super + Alt + B` | Barra superior |
+| `Super + Alt + G` | Modo Goldberg |
+| `Super + E` | Thunar |
+| `Super + Shift + E` | Modo eco |
+| `Super + G` | Game Mode |
+
+---
 
 <div align="center">
 
-### ‍◈ STACK
+### ◈ Stack
 
 <br/>
 
-<img src="https://img.shields.io/badge/QML-00B4AB?style=flat-square&labelColor=0B0B0B" />
-<img src="https://img.shields.io/badge/QUICKSHELL-F5F5F5?style=flat-square&labelColor=0B0B0B" />
-<img src="https://img.shields.io/badge/HYPRLAND-00FFD5?style=flat-square&labelColor=0B0B0B" />
-<img src="https://img.shields.io/badge/LUA-8F8F8F?style=flat-square&labelColor=0B0B0B" />
-<img src="https://img.shields.io/badge/JS-D71921?style=flat-square&labelColor=0B0B0B" />
-<img src="https://img.shields.io/badge/GLSL-4E6187?style=flat-square&labelColor=0B0B0B" />
-<img src="https://img.shields.io/badge/PYTHON-F5F5F5?style=flat-square&labelColor=0B0B0B" />
-<img src="https://img.shields.io/badge/FISH-4E6187?style=flat-square&labelColor=0B0B0B" />
+<img src="https://img.shields.io/badge/Hyprland-0.57.2-2A9D8F?style=for-the-badge&logo=hyprland&logoColor=F5F5F5&labelColor=000000" />
+<img src="https://img.shields.io/badge/Quickshell-0.3.2--1-4A90E2?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/PipeWire-EQ%206%20biquads-34C759?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/TLP-HWP%20balance_performance-FF9F0A?style=for-the-badge&labelColor=000000" />
+<img src="https://img.shields.io/badge/greetd-MacGreeter-8E8E93?style=for-the-badge&labelColor=000000" />
 
 </div>
 
 ---
 
-<!-- ===== SHELL27 · APPLE LAYER ===== -->
-
 <div align="center">
 
-### ‍◈ SEGUNDO PROYECTO · SHELL27
-
-<br/>
-
-<img width="120" src="https://raw.githubusercontent.com/OptiJK181/shell27-Pro/main/assets/linux-logo.png" alt="Mac mini" />
-
-# shell27
-
-**Un escritorio macOS-like en CachyOS/Hyprland.**
-Blur, dock, Finder y animaciones intactos. Sonido real. Sin Hackintosh.
-
-<br/>
-
-<a href="https://github.com/OptiJK181/shell27-Pro">
-<img src="https://img.shields.io/badge/REPO-SHELL27%E2%80%94PRO-F5F5F5?style=for-the-badge&labelColor=000000&logo=apple&logoColor=F5F5F5" />
-</a>
-<a href="https://github.com/OptiJK181/shell27-Pro#personalizaci%C3%B3n-tipo-apple">
-<img src="https://img.shields.io/badge/APPLE%20STYLE-216%20%E2%9C%93-34C759?style=for-the-badge&labelColor=000000" />
-</a>
-
-<br/>
-
-| Iconos | GTK | Fondo | Siri | Audio |
-|:---:|:---:|:---:|:---:|:---:|
-| MacOS-Like-Dark | MacTahoe Dark/Light | Tahoe 4K ↔ 6K | Type-to-Siri | 6 biquads |
-| `QS_ICON_THEME` | auto sync | Day/Night | sin wake word | `shell27_eq` |
-
-<br/>
-
-> *Nothing por fuera. Apple por dentro. Linux al mando.*
-
-</div>
-
----
-
-<!-- ===== SOCIALS ===== -->
-
-<div align="center">
-
-### ‍◈ SOCIALS
+### ◈ Socials
 
 <br/>
 
 <a href="https://guns.lol/andr3wzz">
-<img src="https://img.shields.io/badge/GUNS.LOL-ANDR3WZZ-D71921?style=for-the-badge&labelColor=0B0B0B&logo=about.me&logoColor=D71921" />
+<img src="https://img.shields.io/badge/GUNS.LOL-andr3wzz-F5F5F5?style=for-the-badge&labelColor=000000&logo=about.me" />
 </a>
 &nbsp;
-<img src="https://img.shields.io/badge/DISCORD-alvarez.spider-5865F2?style=for-the-badge&labelColor=0B0B0B&logo=discord&logoColor=5865F2" />
-&nbsp;
-<img src="https://img.shields.io/badge/TWST-⚡-F5F5F5?style=for-the-badge&labelColor=0B0B0B" />
-
-<br/>
-
-> *La salud mental del hombre no es importante.*
+<img src="https://img.shields.io/badge/DISCORD-alvarez.spider-5865F2?style=for-the-badge&labelColor=000000&logo=discord&logoColor=F5F5F5" />
 
 </div>
 
 ---
 
-<!-- ===== STATS ===== -->
-
 <div align="center">
 
-### ‍◈ STATS
+### ◈ Actividad
 
 <br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=OptiJK181&show_icons=true&hide_border=true&bg_color=00000000&title_color=D71921&icon_color=F5F5F5&text_color=8F8F8F&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com?user=OptiJK181&hide_border=true&background=00000000&ring=D71921&fire=D71921&currStreakNum=F5F5F5&sideNums=8F8F8F&currStreakLabel=F5F5F5&sideLabels=8F8F8F&dates=555555" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=OptiJK181&show_icons=true&hide_border=true&bg_color=00000000&title_color=000000&icon_color=007AFF&text_color=6E6E73&include_all_commits=true&count_private=true" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=OptiJK181&bg_color=00000000&color=8F8F8F&line=D71921&point=F5F5F5&area=true&area_color=D71921&hide_border=true&custom_title=ACTIVIDAD" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=OptiJK181&bg_color=00000000&color=6E6E73&line=007AFF&point=000000&area=true&area_color=007AFF&hide_border=true&custom_title=ACTIVIDAD" width="100%" />
 
 </div>
 
 ---
 
-<!-- ===== FOOTER ===== -->
-
 <div align="center">
 
-<br/>
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=OptiJK181&label=VISITAS&color=D71921&style=flat-square&labelColor=0B0B0B&abbreviated=true" />
+<img src="https://komarev.com/ghpvc/?username=OptiJK181&label=VISITAS&color=007AFF&style=for-the-badge&labelColor=000000&abbreviated=true" />
 
 <br/>
 <br/>
 
-<!-- dot matrix footer -->
-<img src="https://img.shields.io/badge/·_·_·_·_·_·_·_·_·_·_·_·-0B0B0B?style=flat-square&labelColor=0B0B0B" />
-
-<br/>
-<br/>
-
-<!-- quote Nothing -->
-<img src="https://readme-typing-svg.demolab.com?font=Ndot+55&size=16&duration=4000&pause=2000&color=555555&center=true&vCenter=true&repeat=false&width=500&height=24&lines=nothing+else+to+see" alt="footer" />
-
-<br/>
-<br/>
+<sub>**Designed like Apple. Built on Linux.**</sub>
 
 </div>
